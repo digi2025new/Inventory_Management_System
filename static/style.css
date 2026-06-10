@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:white;
+}
+
+/* Header */
+
+h1{
+    font-weight:700;
+}
+
+.subtitle{
+    color:#f1f1f1;
+    opacity:0.9;
+}
+
+/* Dashboard Cards */
+
+.stat-card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+}
+
+.stat-card h5{
+    color:white;
+    font-weight:500;
+}
+
+.stat-card h2{
+    margin-top:10px;
+    font-size:34px;
+    font-weight:700;
+}
+
+/* Buttons */
+
+.btn{
+    border:none !important;
+    border-radius:10px !important;
+    font-weight:600 !important;
+}
+
+.btn-success{
+    background:#28a745 !important;
+}
+
+.btn-info{
+    background:#17a2b8 !important;
+}
+
+.btn-primary{
+    background:#0d6efd !important;
+}
+
+/* Search */
+
+.form-control{
+    border-radius:10px !important;
+    border:none !important;
+    padding:12px !important;
+}
+
+/* Table */
+
+.table-wrapper{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.table{
+    color:black;
+}
+
+.table th{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.table tbody tr:hover{
+    background:#f8f9fa;
+}
+
+/* Footer */
+
+.footer{
+    color:white;
+    opacity:0.9;
+    font-size:14px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .stat-card{
+        margin-bottom:15px;
+    }
+
+    .btn{
+        margin-top:5px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+}
